@@ -1,0 +1,13 @@
+enum AppColors {
+  ACTIVECOLOR = '#007AFF',
+  BACKGROUNDCOLOR = '#F6F6F6',
+  BLACK = '#000000',
+  WHITE = '#FFFFFF',
+  BORDERCOLOR = '#cdcdcd',
+  SECONDTEXTCOLOR = '#8E8E93',
+  LIGHTBLUE = '#E7F1FF',
+  SUCCESS = '#19A15F',
+  CARD = '#F9FAFB',
+}
+
+export {AppColors};
